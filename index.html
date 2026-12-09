@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ===== Référencement (SEO) ===== -->
+<title>Photographe &amp; vidéaste aquatique et outdoor, Pays Basque | Mathilde Belin</title>
+<meta name="description" content="Mathilde Belin, photographe et vidéaste aquatique et outdoor au Pays Basque. Surf, apnée, foil : shooting produit, athlète et documentaire, sous l'eau comme en surface. Certifiée CAH 1B.">
+<link rel="canonical" href="https://mathildebelin.com/">
+<meta name="author" content="Mathilde Belin">
+<meta name="robots" content="noindex, nofollow"><!-- maquette : à ne pas indexer -->
+<meta name="theme-color" content="#ffffff">
+<!-- Aperçu quand le lien est partagé (WhatsApp, LinkedIn, Facebook…) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Mathilde Belin">
+<meta property="og:url" content="https://mathildebelin.com/">
+<meta property="og:title" content="Mathilde Belin, photographe & vidéaste aquatique et outdoor">
+<meta property="og:description" content="Surf, apnée, foil : shooting produit, athlète et documentaire, sous l'eau comme en surface. Pays Basque.">
+<meta property="og:image" content="https://mathildebelin.com/img/trio1-DSC09178.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Fiche structurée lue par Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Mathilde Belin, photographe & vidéaste aquatique et outdoor",
+  "url": "https://mathildebelin.com/",
+  "image": "https://mathildebelin.com/img/trio1-DSC09178.jpg",
+  "email": "mathilde@belin.fr",
+  "telephone": "+33 6 95 02 41 18",
+  "description": "Photographie et vidéo aquatique et outdoor : shooting produit, shooting athlète et documentaire. Surf, apnée, foil. Prises de vue sous la surface comme au-dessus.",
+  "areaServed": ["Pays Basque", "France"],
+  "address": { "@type": "PostalAddress", "addressRegion": "Pays Basque", "addressCountry": "FR" },
+  "knowsLanguage": "fr",
+  "sameAs": ["https://www.instagram.com/mathildebelin/"],
+  "founder": {
+    "@type": "Person",
+    "name": "Mathilde Belin",
+    "jobTitle": "Photographe et vidéaste aquatique et outdoor",
+    "hasCredential": "CAH 1B (certificat d'aptitude à l'hyperbarie, plongée professionnelle)"
+  },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Shooting produit aquatique et outdoor" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Shooting athlète surf, foil, apnée" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Prises de vue documentaires aquatiques et d'aventure" } }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fond:#ffffff;
+  --ardoise:#2e333a;   /* noir ardoise */
+  --gris:#7d8288;
+  --ligne:#ebebeb;
+  --rouge:#e2694e;     /* le corail : troisième lecture, avec parcimonie */
+  --titre:'Exo 2',system-ui,sans-serif;
+  --texte:'Inter',system-ui,sans-serif;
+  --marge:clamp(16px,4vw,64px);
+  --max:1440px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fond);color:var(--ardoise);font:400 16px/1.65 var(--texte);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--rouge);color:#fff}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--marge)}
+
+/* ---------- curseur : point rouge, négatif sur les zones actives ---------- */
+@media (pointer:fine){ html, a, button, input, textarea, label, figure{cursor:none} }
+.curseur{position:fixed;left:0;top:0;z-index:100;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--rouge);pointer-events:none;
+  transition:background .25s}
+/* même taille : le point passe simplement en négatif */
+.curseur.negatif{background:#fff;mix-blend-mode:difference}
+.curseur.cache{opacity:0}
+@media (pointer:coarse){.curseur{display:none}}
+
+/* ---------- en-tête ---------- */
+header.top{position:fixed;inset:0 0 auto;z-index:20;color:#fff;transition:background .4s,color .4s,box-shadow .4s}
+header.top.scrolled{background:rgba(255,255,255,.94);backdrop-filter:blur(8px);color:var(--ardoise);box-shadow:0 1px 0 var(--ligne)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:80px}
+.logo{font:500 24px/1 var(--titre);letter-spacing:.01em}
+nav ul{display:flex;gap:10px;list-style:none}
+nav a{display:inline-block;font-size:13px;border:1px solid currentColor;border-radius:99px;padding:8px 16px;transition:background .25s,color .25s,border-color .25s}
+nav a:hover{background:currentColor}
+nav a:hover span{color:var(--ardoise)}
+header.top.scrolled nav a:hover span{color:#fff}
+@media (max-width:640px){nav li:not(:last-child){display:none}}
+
+/* ---------- hero : photo noir & blanc + corail rouge par-dessus ---------- */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#222;color:#fff}
+.hero .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:grayscale(1) contrast(1.05);transform-origin:50% 60%;will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,0) 65%,rgba(0,0,0,.45) 100%);pointer-events:none}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.hero .bas{position:absolute;left:0;right:0;bottom:clamp(24px,5vh,48px);z-index:2;pointer-events:none}
+.hero .bas .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.hero h1{font:500 clamp(18px,2vw,26px)/1.2 var(--titre);letter-spacing:.12em;text-transform:uppercase}
+.hero .lieu{font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+
+/* ---------- repère de section ---------- */
+.etiquette{font:500 12px/1 var(--texte);letter-spacing:.14em;text-transform:uppercase;color:var(--gris);display:flex;align-items:center;gap:14px;margin-bottom:clamp(28px,5vh,48px)}
+.etiquette .idx{font:500 13px/1 var(--titre);letter-spacing:0;color:var(--ardoise)}
+.etiquette::after{content:"";flex:1;height:1px;background:currentColor;opacity:.35;transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.8,.2,1) .2s}
+.etiquette.vu::after,.vu .etiquette::after{transform:none}
+h2{font:400 clamp(26px,3vw,42px)/1.2 var(--titre);letter-spacing:-.01em}
+[data-reveal]{opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1.1s cubic-bezier(.2,.8,.2,1)}
+[data-reveal].vu{opacity:1;transform:none}
+
+/* ---------- galerie ---------- */
+.galerie-bloc{padding-top:clamp(64px,10vh,110px)}
+.galerie{display:flex;flex-direction:column;gap:clamp(8px,1vw,14px)}
+.rang{display:flex;gap:clamp(8px,1vw,14px)}
+.rang figure{flex:var(--r) 1 0;aspect-ratio:var(--r);overflow:hidden;background:var(--ligne);
+  opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.rang figure.vu{opacity:1;transform:none}
+.rang img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.rang figure:hover img{transform:scale(1.03)}
+@media (max-width:700px){.rang{flex-direction:column}.rang figure{flex:none;width:100%}}
+
+/* ---------- présentation ---------- */
+.presentation{position:relative;padding:clamp(100px,16vh,180px) 0;overflow:hidden}
+/* corail en arrière-plan, qui pousse depuis le coin bas droit */
+#corail-presentation{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.presentation .grille{position:relative;z-index:1}
+/* texte à gauche, photo calée en bas à droite, côte à côte même sur écran moyen */
+.presentation .grille{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,6vw,110px);align-items:end}
+.presentation p{margin-top:18px;max-width:54ch;color:#4a5058}
+/* la photo prend exactement la hauteur du texte, du titre au dernier paragraphe (réglé en JS) */
+.portrait{position:relative;width:clamp(170px,22vw,300px)}
+.portrait canvas{position:absolute;left:-40%;top:-12%;width:180%;height:124%;pointer-events:none}
+.portrait .cadre{position:relative;aspect-ratio:720/1340;overflow:hidden}
+.portrait img{width:100%;height:100%;object-fit:cover}
+@media (max-width:560px){.presentation .grille{grid-template-columns:1fr}.portrait{justify-self:end;width:60%}}
+
+/* ---------- ce sur quoi je peux travailler (bloc sombre) ---------- */
+.sombre{background:var(--ardoise);color:#fff;padding:clamp(80px,13vh,150px) 0}
+.sombre .etiquette{color:rgba(255,255,255,.55)}
+.sombre .etiquette .idx{color:#fff}
+.sombre h2.besoin{max-width:26ch;margin-bottom:clamp(36px,6vh,64px)}
+.cartes{display:grid;grid-template-columns:1.45fr 1fr 1.2fr;gap:clamp(12px,1.6vw,24px);align-items:stretch}
+.carte{position:relative;height:clamp(380px,58vh,560px);overflow:hidden;background:#383e46;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,2vw,32px)}
+.carte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18;filter:grayscale(1);transform:scale(1.06);transition:opacity .7s,filter .7s,transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.carte::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,51,58,0) 40%,rgba(46,51,58,.85) 100%)}
+.carte:hover img{opacity:1;filter:none;transform:none}
+.carte .txt{position:relative;z-index:1}
+.carte .n{font:500 13px/1 var(--titre);opacity:.6}
+.carte h3{font:400 clamp(26px,2.6vw,40px)/1.1 var(--titre);margin:12px 0 10px;letter-spacing:-.01em}
+.carte p.accroche{font:400 16px/1.35 var(--titre);color:#fff;max-height:none;opacity:1;margin-bottom:10px}
+.carte p{font-size:14px;color:rgba(255,255,255,.75);max-width:34ch;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s,opacity .5s}
+.carte:hover p{max-height:120px;opacity:1}
+@media (hover:none){.carte img{opacity:.7;filter:none}.carte p{max-height:none;opacity:1}}
+@media (max-width:800px){.cartes{grid-template-columns:1fr}.carte{height:340px}}
+
+/* ---------- travaillons ensemble ---------- */
+.contact{padding:clamp(100px,16vh,180px) 0 clamp(60px,10vh,110px)}
+.contact .grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,110px)}
+.contact .intro p{margin-top:16px;color:#4a5058;max-width:40ch}
+.coordonnees{display:flex;flex-direction:column;justify-content:flex-end;border-top:1px solid var(--ardoise)}
+.coordonnees a{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:clamp(20px,3.5vh,32px) 0;border-bottom:1px solid var(--ligne)}
+.coordonnees .lib{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris)}
+.coordonnees .val{font:400 clamp(22px,2.6vw,38px)/1.15 var(--titre);letter-spacing:-.01em;transition:color .25s}
+.coordonnees a:hover .val{color:var(--rouge)}
+@media (max-width:800px){.contact .grille{grid-template-columns:1fr}}
+
+footer{background:var(--ardoise)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:28px;padding-bottom:32px;font-size:13px;color:rgba(255,255,255,.6)}
+footer a{color:rgba(255,255,255,.85);transition:color .25s}
+footer a:hover{color:var(--rouge)}
+footer .wrap{align-items:center}
+footer .insta{display:inline-flex;line-height:0}
+
+/* ---------- visionneuse ---------- */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(255,255,255,.97);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .35s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:92vw;max-height:86vh;object-fit:contain}
+.lb button{position:absolute;background:none;border:0;font:400 14px/1 var(--texte);color:var(--gris);padding:16px}
+.lb button:hover{color:var(--ardoise)}
+.lb .fermer{top:12px;right:calc(var(--marge) - 16px)}
+.lb .prec{left:calc(var(--marge) - 16px);top:50%;transform:translateY(-50%)}
+.lb .suiv{right:calc(var(--marge) - 16px);top:50%;transform:translateY(-50%)}
+.lb .cpt{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--gris)}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms!important;animation-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="curseur" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a href="#" class="logo" data-actif>mathilde belin</a>
+    <nav><ul>
+      <li><a href="#travail" data-actif><span>Travail</span></a></li>
+      <li><a href="#presentation" data-actif><span>À propos</span></a></li>
+      <li><a href="#contact" data-actif><span>Contact</span></a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <img class="photo" src="img/trio6-DSC07011.jpg" alt="Noir et blanc : un surfeur entre dans l'eau, planche sous le bras, devant des collines">
+  <canvas id="corail-hero" aria-hidden="true"></canvas>
+  <div class="bas"><div class="wrap">
+    <h1>Photographe &amp; vidéaste aquatique et outdoor</h1>
+    <span class="lieu">Pays Basque</span>
+  </div></div>
+</section>
+
+<!-- ============ GALERIE ============
+     Une ligne = un dossier Fav3/TrioN, ordonnée pour que les couleurs s'enchaînent. -->
+<section class="galerie-bloc" id="travail">
+<div class="wrap">
+  <div class="galerie">
+    <div class="rang">
+      <figure style="--r:1.5"><img src="img/trio1-DSC09178.jpg" alt="Un surfeur dans le tube d'une vague turquoise, devant une falaise dorée"></figure>
+      <figure style="--r:1.5"><img src="img/trio1-DSC09132.jpg" alt="Un surfeur minuscule glisse au pied d'une immense falaise éclairée par le soleil"></figure>
+      <figure style="--r:1.5"><img src="img/trio1-DSC09535.jpg" alt="Un surfeur en lycra rouge rame en souriant, la falaise derrière lui"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:.6665"><img src="img/trio9-DSC06740.jpg" alt="Un surfeur prend une vague bleu profond sous un ciel clair" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio9-DSC06442.jpg" alt="Un surfeur torse nu glisse à contre-jour devant des collines vertes" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio9-DSC06658.jpg" alt="Gros plan sur les jambes d'un surfeur dans une gerbe d'écume" loading="lazy"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:.6505"><img src="img/trio4-DSC01136.jpg" alt="Un surfeur en combinaison sur une vague grise, la ville en arrière-plan" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio4-DSC01149.jpg" alt="Un surfeur souriant penché sur sa vague, vu au ras de l'eau" loading="lazy"></figure>
+      <figure style="--r:.6205"><img src="img/trio4-DSC01185.jpg" alt="Un surfeur au loin sur une petite vague, ciel blanc" loading="lazy"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:.6665"><img src="img/trio5-DSC05312.jpg" alt="Un surfeur dans l'eau à côté de sa planche, regard caméra" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio5-DSC05204.jpg" alt="Un surfeur en débardeur blanc vu depuis l'eau, entouré de gouttes" loading="lazy"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:1.5"><img src="img/trio6-DSC07011.jpg" alt="Noir et blanc : un surfeur entre dans l'eau, planche sous le bras" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio6-DSC06768.jpg" alt="Noir et blanc : un surfeur sur une vague sous un ciel nuageux" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio6-DSC06805-4.jpg" alt="Noir et blanc : un surfeur passe sous la vague avec sa planche" loading="lazy"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:1.5"><img src="img/trio7-DSC05577.jpg" alt="Un surfeur passe sous la vague, vu d'en dessous dans une eau bleue" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio7-DSC05620.jpg" alt="Silhouette d'un surfeur et de sa planche vue depuis le fond, soleil derrière" loading="lazy"></figure>
+      <figure style="--r:.6665"><img src="img/trio7-DSC04294-2.jpg" alt="Texture de l'eau brassée sous une vague, bleu profond" loading="lazy"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:.6665"><img src="img/trio3-DSC02868.jpg" alt="Un apnéiste plonge tête la première vers un corail" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio3-DSC02862-4.jpg" alt="Un apnéiste flotte au-dessus d'un corail en forme de pile d'assiettes" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio3-DSC02709.jpg" alt="Un nageur allongé sur le sable au fond de l'eau, traversé de reflets de lumière" loading="lazy"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:.6665"><img src="img/trio2-DSC04066.jpg" alt="Un surfeur assis sur sa planche dans un contre-jour doré" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio2-DSC08351.jpg" alt="Silhouette d'un surfeur sur une vague au coucher du soleil" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio2-DSC08474.jpg" alt="Une surfeuse allongée sur sa planche sous un ciel rose et violet" loading="lazy"></figure>
+    </div>
+    <div class="rang">
+      <figure style="--r:1.415"><img src="img/trio8-DSC00331.jpg" alt="Un foiler glisse au soleil couchant, des surfeurs au loin" loading="lazy"></figure>
+      <figure style="--r:1.409"><img src="img/trio8-DSC00389.jpg" alt="Silhouette d'un foiler devant un horizon doré" loading="lazy"></figure>
+      <figure style="--r:1.5"><img src="img/trio8-DSC00397.jpg" alt="Un foiler en contre-jour sous des nuages orangés" loading="lazy"></figure>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ============ PRÉSENTATION ============ -->
+<section class="presentation" id="presentation">
+  <canvas id="corail-presentation" aria-hidden="true"></canvas>
+  <div class="wrap grille">
+    <div data-reveal id="presentation-txt">
+      <div class="etiquette"><span class="idx">01</span>Qui je suis</div>
+      <h2>Sous la surface comme au-dessus.</h2>
+      <p>Je suis Mathilde, photographe et vidéaste basée au Pays Basque. Ancienne monitrice de plongée, je suis titulaire du CAH 1B, la certification professionnelle pour travailler sous l'eau : je tourne aussi bien en profondeur qu'à la surface ou sur la terre ferme.</p>
+      <p>Pratiquante de sports aquatiques, je connais les contraintes de chaque discipline : où se placer au line-up, le rythme d'un apnéiste, la lumière qui change en quelques minutes. Ma force, c'est la polyvalence : photo ou vidéo, dans l'eau ou en dehors, je m'adapte au terrain et à votre besoin.</p>
+      <p>Passionnée par l'océan et la nature, je suis particulièrement attachée aux projets qui portent des enjeux environnementaux.</p>
+    </div>
+    <div class="portrait" data-reveal>
+      <canvas id="corail-portrait" aria-hidden="true"></canvas>
+      <div class="cadre"><img src="img/mathilde-recadre.jpg" alt="Mathilde Belin sur une plage, son caisson étanche et ses palmes à la main" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CE SUR QUOI JE PEUX TRAVAILLER ============ -->
+<section class="sombre" id="services">
+  <div class="wrap">
+    <div class="etiquette" data-reveal><span class="idx">02</span>Votre besoin</div>
+    <h2 class="besoin" data-reveal>Un produit à mettre en valeur, un athlète à suivre, une histoire à raconter ?</h2>
+    <div class="cartes">
+      <article class="carte" data-reveal data-actif>
+        <img src="img/service-maillot.jpg" alt="" loading="lazy">
+        <div class="txt"><span class="n">01</span><h3>Produit</h3><p class="accroche">Votre produit dans son élément.</p><p>Combinaisons, palmes, boards, textile : je les mets en scène en conditions réelles, dans la vague ou sous la surface, en photo comme en vidéo. Livraison dans des délais serrés.</p></div>
+      </article>
+      <article class="carte" data-reveal data-actif>
+        <img src="img/service-foil.jpg" alt="" loading="lazy">
+        <div class="txt"><span class="n">02</span><h3>Athlète</h3><p class="accroche">Vos sessions, vues de l'intérieur.</p><p>Surf, foil, apnée : je connais les contraintes de votre pratique et je me place au bon endroit. Des images pour vos sponsors, vos réseaux et votre dossier de presse.</p></div>
+      </article>
+      <article class="carte" data-reveal data-actif>
+        <img src="img/trio3-DSC02868.jpg" alt="" loading="lazy">
+        <div class="txt"><span class="n">03</span><h3>Documentaire</h3><p class="accroche">Votre caméra au plus près de l'action.</p><p>Pour retranscrire le réel, même dans les conditions les plus extrêmes : séquences aquatiques et d'aventure, du format court au film.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAVAILLONS ENSEMBLE ============ -->
+<section class="contact" id="contact">
+  <div class="wrap grille">
+    <div class="intro" data-reveal>
+      <div class="etiquette"><span class="idx">03</span>Travaillons ensemble</div>
+      <h2>On se jette à l'eau ?</h2>
+      <p>Un produit à mettre à l'eau, une session à couvrir, un film en préparation : écrivez-moi ou appelez-moi. Je réponds en moins de 24 h et je peux me rendre disponible très rapidement.</p>
+    </div>
+    <div class="coordonnees" data-reveal>
+      <a href="mailto:mathilde@belin.fr" data-actif><span class="lib">Email</span><span class="val">mathilde@belin.fr</span></a>
+      <a href="tel:+33695024118" data-actif><span class="lib">Téléphone</span><span class="val">+33 6 95 02 41 18</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mathilde Belin · Photographe &amp; vidéaste aquatique et outdoor · Pays Basque</span>
+    <a href="mailto:mathilde@belin.fr">mathilde@belin.fr</a>
+    <a href="tel:+33695024118">+33 6 95 02 41 18</a>
+    <a class="insta" href="https://www.instagram.com/mathildebelin/" target="_blank" rel="noopener" aria-label="Instagram de Mathilde Belin" data-actif>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visionneuse">
+  <img alt="">
+  <button class="fermer" type="button" data-actif>Fermer ✕</button>
+  <button class="prec" type="button" aria-label="Photo précédente" data-actif>←</button>
+  <button class="suiv" type="button" aria-label="Photo suivante" data-actif>→</button>
+  <span class="cpt"></span>
+</div>
+
+<script>
+(() => {
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(pointer: fine)').matches;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const ROUGE = [226, 105, 78];
+
+/* =========================================================
+   Motif corail : réaction-diffusion de Gray-Scott
+   (le même processus que les labyrinthes des coraux cerveaux).
+   ========================================================= */
+class Corail {
+  constructor(canvas, o) {
+    this.c = canvas; this.ctx = canvas.getContext('2d');
+    this.o = Object.assign({ cols: 200, alpha: .7, seeds: 20, mask: null, iter: 6, pre: 120 }, o);
+    this.off = document.createElement('canvas'); this.ox = this.off.getContext('2d');
+    this.visible = true; this.init();
+    new IntersectionObserver(e => this.visible = e[0].isIntersecting).observe(canvas);
+    addEventListener('resize', () => { clearTimeout(this.t); this.t = setTimeout(() => this.init(), 250); });
+  }
+  init() {
+    const r = this.c.getBoundingClientRect();
+    this.c.width = Math.round(r.width || 400); this.c.height = Math.round(r.height || 400);
+    const W = this.W = this.o.cols, H = this.H = clamp(Math.round(W * this.c.height / this.c.width), 20, 320);
+    this.off.width = W; this.off.height = H; this.img = this.ox.createImageData(W, H);
+    const n = W * H;
+    this.u = new Float32Array(n).fill(1); this.v = new Float32Array(n); this.u2 = new Float32Array(n); this.v2 = new Float32Array(n);
+    this.m = new Float32Array(n);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) this.m[y * W + x] = this.o.mask ? this.o.mask(x / W, y / H) : 1;
+    for (let i = 0; i < this.o.seeds; i++) { const p = this.o.seedAt ? this.o.seedAt() : [Math.random(), Math.random()]; this.seed(p[0] * W, p[1] * H, 2); }
+    this.step(reduce ? 3000 : this.o.pre); this.draw();
+  }
+  seed(cx, cy, r) {
+    const { W, H } = this;
+    for (let y = -r; y <= r; y++) for (let x = -r; x <= r; x++) {
+      const X = ((Math.round(cx) + x) % W + W) % W, Y = clamp(Math.round(cy) + y, 0, H - 1), i = Y * W + X;
+      this.u[i] = .5; this.v[i] = .5 + Math.random() * .2;
+    }
+  }
+  step(n) {
+    const { W, H } = this, F = .029, K = .057;
+    for (let t = 0; t < n; t++) {
+      const u = this.u, v = this.v, U = this.u2, V = this.v2;
+      for (let y = 0; y < H; y++) {
+        const ym = Math.max(y - 1, 0) * W, y0 = y * W, yp = Math.min(y + 1, H - 1) * W;
+        for (let x = 0; x < W; x++) {
+          const xm = (x - 1 + W) % W, xp = (x + 1) % W, i = y0 + x;
+          const lu = .2 * (u[y0 + xm] + u[y0 + xp] + u[ym + x] + u[yp + x]) + .05 * (u[ym + xm] + u[ym + xp] + u[yp + xm] + u[yp + xp]) - u[i];
+          const lv = .2 * (v[y0 + xm] + v[y0 + xp] + v[ym + x] + v[yp + x]) + .05 * (v[ym + xm] + v[ym + xp] + v[yp + xm] + v[yp + xp]) - v[i];
+          const uvv = u[i] * v[i] * v[i];
+          U[i] = u[i] + lu - uvv + F * (1 - u[i]);
+          V[i] = v[i] + .5 * lv + uvv - (K + F) * v[i];
+        }
+      }
+      this.u = U; this.v = V; this.u2 = u; this.v2 = v;
+    }
+  }
+  draw() {
+    const d = this.img.data, v = this.v, m = this.m, a = this.o.alpha * 255;
+    for (let i = 0, j = 0; i < v.length; i++, j += 4) {
+      d[j] = ROUGE[0]; d[j + 1] = ROUGE[1]; d[j + 2] = ROUGE[2];
+      d[j + 3] = clamp((v[i] - .2) * 5, 0, 1) * m[i] * a;
+    }
+    this.ox.putImageData(this.img, 0, 0);
+    this.ctx.clearRect(0, 0, this.c.width, this.c.height);
+    this.ctx.imageSmoothingQuality = 'high';
+    this.ctx.drawImage(this.off, 0, 0, this.c.width, this.c.height);
+  }
+  paint(e) {
+    const r = this.c.getBoundingClientRect();
+    this.seed((e.clientX - r.left) / r.width * this.W, (e.clientY - r.top) / r.height * this.H, 1);
+  }
+}
+
+/* Hero : corail rouge sur toute la photo, un peu plus discret au centre */
+const heroC = new Corail(document.getElementById('corail-hero'), {
+  cols: 230, alpha: .78, seeds: 26,
+  mask: (x, y) => { const dx = (x - .5) / .5, dy = (y - .55) / .5; return clamp(.35 + Math.hypot(dx, dy) * .8, 0, 1); }
+});
+document.getElementById('hero').addEventListener('pointermove', e => heroC.paint(e));
+
+/* Portrait : juste un petit peu de corail qui pousse sur le bord droit */
+const portC = new Corail(document.getElementById('corail-portrait'), {
+  cols: 120, alpha: .9, seeds: 5, pre: 60,
+  seedAt: () => [.78 + Math.random() * .12, .15 + Math.random() * .7],
+  mask: (x, y) => clamp((x - .62) * 6, 0, 1) * clamp((1 - Math.abs(y - .5) * 2) * 2.2, 0, 1)
+});
+
+/* portrait : même hauteur que le texte, du haut du titre au bas du dernier paragraphe */
+const txt = document.getElementById('presentation-txt'), portrait = document.querySelector('.portrait');
+function ajustePortrait() {
+  if (innerWidth <= 560) { portrait.style.width = ''; return; }
+  const h2 = txt.querySelector('h2'), last = txt.querySelector('p:last-of-type');
+  const h = last.offsetTop + last.offsetHeight - h2.offsetTop;
+  portrait.style.width = Math.round(h * 720 / 1340) + 'px';
+}
+addEventListener('load', ajustePortrait); addEventListener('resize', ajustePortrait);
+document.fonts && document.fonts.ready.then(ajustePortrait);
+ajustePortrait();
+
+/* Qui je suis : corail en arrière-plan, dense dans le coin bas droit, qui s'efface vers le texte */
+const presC = new Corail(document.getElementById('corail-presentation'), {
+  cols: 260, alpha: 1, seeds: 34, pre: 500,
+  seedAt: () => [.5 + Math.random() * .5, .35 + Math.random() * .65],
+  mask: (x, y) => clamp((1 - Math.hypot((1 - x) / .62, (1 - y) / 1.05)) * 3, 0, 1)
+});
+document.getElementById('presentation').addEventListener('pointermove', e => presC.paint(e));
+
+/* boucle : on n'anime que ce qui est visible */
+const hero = document.getElementById('hero'), photo = hero.querySelector('.photo'), top = document.getElementById('top');
+let frame = 0;
+(function loop() {
+  frame++;
+  const y = scrollY, hp = clamp(y / innerHeight, 0, 1);
+  if (!reduce) photo.style.transform = `scale(${1 + hp * .08})`;
+  heroC.c.style.opacity = 1 - hp * 1.1;
+  if (!reduce && frame % 2 === 0) {
+    if (heroC.visible && hp < .95) { heroC.step(6); heroC.draw(); }
+    if (portC.visible && frame % 4 === 0) { portC.step(3); portC.draw(); }
+    if (presC.visible && frame % 4 === 2) { presC.step(4); presC.draw(); }
+  }
+  top.classList.toggle('scrolled', y > innerHeight - 90);
+  requestAnimationFrame(loop);
+})();
+
+/* ---------- curseur : point rouge, négatif sur les zones actives ---------- */
+if (fine) {
+  const cur = document.querySelector('.curseur');
+  let x = -100, y = -100, cx = x, cy = y;
+  addEventListener('pointermove', e => { x = e.clientX; y = e.clientY; });
+  document.addEventListener('pointerleave', () => cur.classList.add('cache'));
+  document.addEventListener('pointerenter', () => cur.classList.remove('cache'));
+  document.addEventListener('pointerover', e => cur.classList.toggle('negatif', !!e.target.closest('[data-actif], .rang figure, input, textarea')));
+  (function suivre() {
+    cx += (x - cx) * .3; cy += (y - cy) * .3;
+    cur.style.transform = `translate(${cx}px,${cy}px)`;
+    requestAnimationFrame(suivre);
+  })();
+}
+
+/* ---------- galerie : les photos arrivent l'une après l'autre ---------- */
+const figs = [...document.querySelectorAll('.rang figure')];
+const ioRang = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  [...e.target.children].forEach((f, i) => setTimeout(() => f.classList.add('vu'), i * 220));
+  ioRang.unobserve(e.target);
+}), { threshold: .2 });
+document.querySelectorAll('.rang').forEach(r => ioRang.observe(r));
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); } }), { threshold: .15 });
+document.querySelectorAll('[data-reveal]').forEach((el, i) => { el.style.transitionDelay = (i % 3) * .12 + 's'; io.observe(el); });
+
+/* ---------- visionneuse ---------- */
+const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), cpt = lb.querySelector('.cpt');
+let cur = 0;
+const show = i => { cur = (i + figs.length) % figs.length; const im = figs[cur].querySelector('img'); lbImg.src = im.src; lbImg.alt = im.alt; cpt.textContent = `${cur + 1} / ${figs.length}`; };
+figs.forEach((f, i) => f.addEventListener('click', () => { show(i); lb.classList.add('on'); }));
+lb.querySelector('.fermer').onclick = () => lb.classList.remove('on');
+lb.querySelector('.prec').onclick = e => { e.stopPropagation(); show(cur - 1); };
+lb.querySelector('.suiv').onclick = e => { e.stopPropagation(); show(cur + 1); };
+lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('on'); });
+addEventListener('keydown', e => {
+  if (!lb.classList.contains('on')) return;
+  if (e.key === 'Escape') lb.classList.remove('on');
+  if (e.key === 'ArrowLeft') show(cur - 1);
+  if (e.key === 'ArrowRight') show(cur + 1);
+});
+})();
+</script>
+</body>
+</html>
