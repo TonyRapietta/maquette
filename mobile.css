@@ -1,0 +1,58 @@
+/* =====================================================================
+   VERSION MOBILE — Mathilde Belin
+   Ce fichier ne s'applique qu'aux écrans de 800 px de large ou moins
+   (téléphones, petites tablettes en portrait). Voir la balise
+   <link ... media="(max-width:800px)"> dans index.html.
+
+   Tout ce qui est écrit ici remplace le style ordinateur sur mobile,
+   sans jamais toucher à la version ordinateur.
+
+   Astuce : pour afficher un élément uniquement sur mobile ou uniquement
+   sur ordinateur, ajoute-lui la classe "seulement-mobile" ou
+   "seulement-ordi" dans index.html.
+   ===================================================================== */
+
+.seulement-ordi{display:none !important}
+.seulement-mobile{display:revert !important}
+
+/* ---------- Corail : aucune animation sur mobile ---------- */
+/* (le script ne lance pas non plus le calcul du corail sous 800 px) */
+#corail-hero, #corail-portrait, #corail-presentation{display:none}
+
+/* ---------- Haut de page : photo carrée pour voir le surfeur en entier ---------- */
+.hero{height:auto;min-height:0;aspect-ratio:1/1}
+.hero .photo{object-position:50% 50%}
+.hero .bas{bottom:16px}
+.hero .lieu{font-size:10px;letter-spacing:.12em}
+
+/* ---------- Menu ---------- */
+/* sur petit téléphone, on ne garde que le bouton Contact */
+@media (max-width:640px){
+  nav li:not(:last-child){display:none}
+}
+
+/* ---------- Galerie : on garde 2 à 3 photos par ligne, juste plus petites ---------- */
+.galerie, .rang{gap:4px}
+
+/* ---------- Qui je suis : texte plus petit ---------- */
+.presentation h2{font-size:22px}
+.presentation p{font-size:14px;line-height:1.6;margin-top:14px}
+
+/* ---------- Qui je suis : texte puis photo en dessous ---------- */
+/* (sous 560 px, le script arrête aussi d'ajuster la photo à la hauteur du texte) */
+@media (max-width:560px){
+  .presentation .grille{grid-template-columns:1fr}
+  .portrait{justify-self:center;width:60%}
+}
+
+/* ---------- Votre besoin : cartes ---------- */
+@media (max-width:640px){
+  .cartes{grid-template-columns:minmax(0,1fr)}
+  .carte{height:340px}
+}
+/* Athlète : cadrage sur le rider en foil */
+.carte img.cadre-foil{object-position:100% 50%}
+
+/* ---------- Contact : texte puis boutons, pleine largeur ---------- */
+.contact .grille{grid-template-columns:1fr}
+.boutons{justify-self:stretch;max-width:none}
